@@ -1,49 +1,54 @@
-# 🧠 Exercícios de Lógica de Programação
+# 🧠 Lógica de Programação
 
-Este repositório contém exercícios de lógica de programação desenvolvidos durante meus estudos iniciais em tecnologia.  
-O objetivo é fortalecer meu raciocínio lógico e criar uma base sólida para avançar em linguagens como **Python**, **Java** e **JavaScript**.
+Repositório dedicado aos meus primeiros estudos de lógica de programação, algoritmos e pensamento computacional.
+
+## 📖 Sobre o repositório
+
+Este repositório reúne exercícios introdutórios desenvolvidos em Portugol, como parte da minha formação em programação.
+
+O objetivo é documentar meu aprendizado e acompanhar minha evolução técnica.
+
+## 🛠️ Tecnologias utilizadas
+
+![Portugol](https://img.shields.io/badge/Portugol-00599C?style=for-the-badge)
+![Visualg](https://img.shields.io/badge/Visualg-007ACC?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+## 📂 Exercícios
+
+| Exercício | Tema |
+|---|---|
+| Adivinhe o número | Jogo de adivinhação |
+| Cadastramento de vendedores | Cadastro de informações |
+| Reserva do restaurante | Sistema de reservas |
+| Condicional encadeada | Estruturas condicionais |
+| Tamanho da blusa | Classificação por condições |
+
+## 🎯 Objetivos de aprendizado
+
+- Desenvolver o raciocínio lógico.
+- Compreender variáveis e operadores.
+- Aprender estruturas condicionais.
+- Praticar estruturas de repetição.
+- Desenvolver habilidades de resolução de problemas.
+- Evoluir progressivamente para Python.
+
+## ▶️ Como executar
+
+1. Instale o Visualg.
+2. Baixe os arquivos com extensão `.ALG`.
+3. Abra o exercício desejado no Visualg.
+4. Execute o algoritmo.
+
+## 👨‍💻 Autor
+
+**Lucas Estevam Rodrigues**
+
+Ingressante em Engenharia de Software — UniBH.
+
+[LinkedIn](https://www.linkedin.com/in/lucas-estevam-rodrigues-programador) |
+[GitHub](https://github.com/Lucas1708-coder)
 
 ---
 
-## 📚 Conteúdos trabalhados
-
-- ✔️ Estruturas condicionais  
-- ✔️ Estruturas de repetição  
-- ✔️ Entrada e saída de dados  
-- ✔️ Operadores lógicos e aritméticos  
-- ✔️ Resolução de problemas reais  
-- ✔️ Princípios de pensamento computacional
-
----
-
-## 📁 Lista de exercícios incluídos
-
-- `ADIVINHE_O_NÚMERO.ALG`  
-- `CADASTRAMENTO_DE_VENDEDORES.ALG`  
-- `condicional_encadeada.ALG`  
-- `RESERVA_DO_RESTAURANTE.ALG`  
-- `tamanho_blusa.ALG`
-
----
-
-## 🎯 Objetivo deste repositório
-
-- Criar uma base forte em lógica de programação  
-- Desenvolver habilidades essenciais para a área de TI  
-- Registrar minha evolução como estudante  
-- Construir meu portfólio para oportunidades como **Menor Aprendiz em TI**
-
----
-
-## 🧑‍💻 Sobre mim
-
-**Lucas Estevam Rodrigues**  
-Estudante de Programação | Buscando oportunidade como **Menor Aprendiz em TI**  
-💼 Desenvolvendo base em lógica, pensamento computacional e desenvolvimento web  
-🌍 Disponível para trabalho remoto ou híbrido (presencial apenas em BH)  
-🔗 LinkedIn: https://www.linkedin.com/in/lucas-estevam-rodrigues-programador
-
----
-
-Obrigado por visitar este repositório!  
-Sinta-se à vontade para acompanhar minha evolução aqui no GitHub. 🚀
+📚 Repositório educacional em constante evolução.
