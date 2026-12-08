@@ -13,19 +13,19 @@ posicao1: inteiro
 
 Inicio
 
-para posicao de 1 ate 2 faÁa
+para posicao de 1 ate 2 fa√ßa
      escreva("nome do vendedor: ")
      leia (nomes [posicao])
-          para posicao1 de 1 ate 2 faÁa
+          para posicao1 de 1 ate 2 fa√ßa
                 escreva ("Venda da semana ", posicao1, " do vendedor ", nomes [posicao], ": ")
                 leia ( vendas [posicao, posicao1])
            fimpara
            
-comissao [posicao] := ( vendas [posicao, 1] + vendas [posicao, 2]) / 0.02
+comissao[posicao] := (vendas[posicao, 1] + vendas[posicao, 2]) * 0.02
 fimpara
 
-para posicao de 1 ate 2 faÁa
-   escreva ("O vendedor ", nomes [posicao], " vendeu (" , vendas [posicao, 1], ", ", vendas [ posicao, 2], " )", "e sua comiss„o È: ", comissao [posicao])
+para posicao de 1 ate 2 fa√ßa
+   escreva ("O vendedor ", nomes [posicao], " vendeu (" , vendas [posicao, 1], ", ", vendas [ posicao, 2], " )", "e sua comiss√£o √©: ", comissao [posicao])
 FIMPARA
 
  
